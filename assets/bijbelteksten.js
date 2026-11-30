@@ -520,6 +520,7 @@
     { ref: "Daniel 2:21", label: "Daniël 2:21" },
     { ref: "Daniel 2:22", label: "Daniël 2:22" },
     { ref: "Daniel 2:23", label: "Daniël 2:23" },
+    { ref: "Daniel 2:47", label: "Daniël 2:47" },
     { ref: "Daniel 3:17-18", label: "Daniël 3:17-18" },
     { ref: "Daniel 4:34-35", label: "Daniël 4:34-35" },
     { ref: "Daniel 6:27", label: "Daniël 6:27" },
