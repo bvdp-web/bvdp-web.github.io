@@ -25,7 +25,7 @@ Perry, Laura - *Transgender to Transformed: A Story of Transition That Will Trul
 
 ## Oude Testament  
 ### lemma.sesb.h:נאף / נַאֲפוּפִים / נִאֻפִים (overspel, echtbreken)  
-BHS[^1]: 31+2+1x in 26+2+1 versen  
+BHS[^1]: 31+2+1x in 26+2+1 verzen  
 
 Exodus 20:14&nbsp;&nbsp;Gij zult niet echtbreken.  
 Leviticus 20:10&nbsp;&nbsp;Een man ook, die met iemands huisvrouw overspel zal gedaan hebben, dewijl hij met zijns naasten vrouw overspel gedaan heeft, zal zekerlijk gedood worden, de overspeler en de overspeelster.  
@@ -37,11 +37,11 @@ Spreuken 30:20&nbsp;&nbsp;Alzo is de weg ener overspelige vrouw; zij eet en wist
 Profetieën waarin God overspel verwijdt.  
 
 ### lemma.sesb.h:זנה.1 / זְנוּנִים (hoererij)  
-BHS: 93+12x in 82+10 versen  
+BHS: 93+12x in 82+10 verzen  
 
 lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים +   
 lemma.sesb.h:זְנוּנִים NOT lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים:  
-BHS: 86+5x in 76+5 versen  
+BHS: 86+5x in 76+5 verzen  
 
 Leviticus 19:29&nbsp;&nbsp;Gij zult uw dochter niet ontheiligen, haar ter hoererij houdende; opdat het land niet hoerere, en het land met schandelijke daden vervuld worde.  
 Leviticus 21:7&nbsp;&nbsp;Zij zullen geen vrouw nemen, die een hoer of ontheiligde is, noch een vrouw nemen, die van haar man verstoten is; want hij is zijn God heilig.  
@@ -57,10 +57,10 @@ Spreuken 29:3&nbsp;&nbsp;Een man, die de wijsheid bemint, verblijdt zijn vader; 
 Geschiedenissen met betrekking tot hoererij en wetten en profetieën met betrekking tot afgodenhoererij.  
 
 ### lemma.sesb.h:קָדֵשׁ.1 (tempelprostituee)  
-BHS: 11x in 9 versen  
+BHS: 11x in 9 verzen  
 
 lemma.sesb.h:קָדֵשׁ.1 NOT lemma.sesb.h:זְנוּנִים NOT lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים:  
-BHS: 10x in 8 versen  
+BHS: 10x in 8 verzen  
 
 Genesis 38:21-22&nbsp;&nbsp;En hij vraagde de lieden van haar plaats, zeggende: Waar is de hoer, die bij deze twee fonteinen aan den weg was? En zij zeiden: Hier is geen hoer geweest.&nbsp;&nbsp;En hij keerde weder tot Juda, en zeide: Ik heb haar niet gevonden; en ook zeiden de lieden van die plaats: Hier is geen hoer geweest.  
 Job 36:14&nbsp;&nbsp;Hun ziel zal in de jonkheid sterven, en hun leven onder de schandjongens.  
@@ -78,7 +78,7 @@ Leviticus 18 en 20 en Deuteronomium 22:22-30
 
 ## Nieuwe Testament  
 ### root.g:μοιχος / moichos (overspel)  
-NA28[^2]: 32x in 27 versen  
+NA28[^2]: 32x in 27 verzen  
 
 *Mattheüs 5:27-28*&nbsp;&nbsp;Gij hebt gehoord, dat [van] de ouden gezegd is: Gij zult geen overspel doen.&nbsp;&nbsp;Maar Ik zeg u, dat zo wie een vrouw [aan] ziet, om dezelve te begeren, die heeft alrede overspel in zijn hart met haar gedaan.  
 *Mattheüs 5:32*&nbsp;&nbsp;Maar Ik zeg u, dat zo wie zijn vrouw verlaten zal, anders dan uit oorzake van hoererij, die maakt, dat zij overspel doet; en zo wie de verlatene zal trouwen, die doet overspel.  
@@ -106,7 +106,7 @@ Jakobus 4:4&nbsp;&nbsp;Overspelers en overspeleressen, weet gij niet, dat de vri
 Openbaring 2:22&nbsp;&nbsp;Zie, Ik werp haar te bed, en die met haar overspel bedrijven, in grote verdrukking, zo zij zich niet bekeren van hun werken.  
 
 ### root.g:πορνη / porné (hoererij)  
-NA28: 56x in 50 versen --> 5 versen dubbel met μοιχος (root.g:πορνη AND root.g:μοιχος):  
+NA28: 56x in 50 verzen --> 5 verzen dubbel met μοιχος (root.g:πορνη AND root.g:μοιχος):  
 Matth. 5:32, 15:19, 19:9, 1 Kor. 6:10 (9), Hebr. 13:4  
 
 Mattheüs 21:31-32&nbsp;&nbsp;Wie van deze twee heeft den wil des vaders gedaan? Zij zeiden tot Hem: De eerste. Jezus zeide tot hen: Voorwaar, Ik zeg u, dat de tollenaars en de hoeren u voorgaan in het Koninkrijk Gods.&nbsp;&nbsp;Want Johannes is tot u gekomen in den weg der gerechtigheid, en gij hebt hem niet geloofd; maar de tollenaars en de hoeren hebben hem geloofd; doch gij, [zulks] ziende, hebt daarna geen berouw gehad, om hem te geloven.  
@@ -152,7 +152,7 @@ Romeinen 1:29&nbsp;&nbsp;Vervuld zijnde met alle ongerechtigheid, hoererij, boos
 ### root.g:ασελγεια / aselgeia (ontucht)  
 root.g:ασελγεια = ontuchtigheid, losbandig gedrag, extreme immoraliteit (meestal seksuele implicatie)  
 
-NA28: 10x in 10 versen --> 2 versen dubbel met πορνεία (root.g:πορνη):
+NA28: 10x in 10 verzen --> 2 verzen dubbel met πορνεία (root.g:πορνη):
 2 Kor. 12:21, Gal. 5:19  
 
 Markus 7:22&nbsp;&nbsp;Dieverijen, gierigheden, boosheden, bedrog, ontuchtigheid, een boos oog, lastering, hovaardij, onverstand.  
@@ -169,7 +169,7 @@ Judas :4&nbsp;&nbsp;Want er zijn sommige mensen ingeslopen, die eertijds tot dit
 
 ### Een vrouw begeren – Matth. 5:28  
 root.g:επιθυμεω = Een sterk verlangen hebben naar wat van iemand anders is en/of zich bezighouden met een activiteit die moreel verkeerd is – ‘begeerte, wellust, kwade verlangens, wellust, begeerte.’  
-NA28: 55x in 51 versen --> wordt zowel positief (zie o.a. Matth. 13:17) als negatief gebruikt.  
+NA28: 55x in 51 verzen --> wordt zowel positief (zie o.a. Matth. 13:17) als negatief gebruikt.  
 
 ## Trouwen i.p.v. Samenwonen (Seks voor het huwelijk?)  
 Tegen echtscheiding en seks buiten het huwelijk, zie alle benadrukte NT-teksten en hoe God het volk Israël aansprak middels de profeten m.b.t. hoererij.  
