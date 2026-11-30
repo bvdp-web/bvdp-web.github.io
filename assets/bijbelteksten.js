@@ -161,6 +161,7 @@
     { ref: "Psalm 30:4-5", label: "Psalm 30:4-5" },
     { ref: "Psalm 31:14-16", label: "Psalm 31:14-16" },
     { ref: "Psalm 31:19-21", label: "Psalm 31:19-21" },
+    { ref: "Psalm 31:25", label: "Psalm 31:25" },
     { ref: "Psalm 32:1-2", label: "Psalm 32:1-2" },
     { ref: "Psalm 32:8", label: "Psalm 32:8" },
     { ref: "Psalm 32:10-11", label: "Psalm 32:10-11" },
