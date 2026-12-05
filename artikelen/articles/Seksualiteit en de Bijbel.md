@@ -1,7 +1,7 @@
 ---
 title: Seksualiteit en de Bijbel
 date: 2026-07-11
-update: 2026-08-15
+update: 2026-12-05
 description: Wat heeft de Bijbel te melden over seksualiteit
 ---
 
@@ -22,12 +22,16 @@ James, Sharon - *Gender Ideology: What Do Christians Need to Know* (2019);
 Perry, Laura - *Transgender to Transformed: A Story of Transition That Will Truly Set You Free* (2020);  
 <a href="https://www.youtube.com/watch?v=QFVJT3s6luA" target="_blank" rel="noopener noreferrer">Former Top P\*rn Star Exposes the Dirty Secrets of the P\*rn Industry</a>;  
 [Wat is Bijbelse seks? – Dr. M. Klaassen](https://www.mklaassen.net/artikelen/wat-is-bijbelse-seks/);  
+Arterburn, Stephen en Fred Stoeker - *Every Man’s Battle: Winning the War on Sexual Temptation One Victory at a Time* (2000);  
+Arterburn, Stephen en Fred Stoeker - *Every Young Man’s Battle: Strategies for Victory in the Real World of Sexual Temptation* (2002);  
+Arterburn, Stephen en Fred Stoeker - *Every Young Man’s Battle Guide: Weapons for the War Against Sexual Temptation* (2009);  
+Ethridge, Shannon en Stephen Arterburn - *Every Young Woman’s Battle: Guarding Your Mind, Heart, and Body in a Sex-Saturated World* (2004)  
 
 ## Oude Testament  
 ### lemma.sesb.h:נאף / נַאֲפוּפִים / נִאֻפִים (overspel, echtbreken)  
 BHS[^1]: 31+2+1x in 26+2+1 verzen  
 
-Exodus 20:14&nbsp;&nbsp;Gij zult niet echtbreken.  
+*Exodus 20:14*&nbsp;&nbsp;Gij zult niet echtbreken.  
 Leviticus 20:10&nbsp;&nbsp;Een man ook, die met iemands huisvrouw overspel zal gedaan hebben, dewijl hij met zijns naasten vrouw overspel gedaan heeft, zal zekerlijk gedood worden, de overspeler en de overspeelster.  
 Deuteronomium 5:18&nbsp;&nbsp;En gij zult geen overspel doen.  
 Job 24:15&nbsp;&nbsp;Ook neemt het oog des overspelers de schemering waar, zeggende: Geen oog zal mij zien; en hij legt een deksel op het aangezicht.  
@@ -52,7 +56,6 @@ Deuteronomium 23:18&nbsp;&nbsp;Gij zult geen hoerenloon noch hondenprijs in het 
 Spreuken 6:26&nbsp;&nbsp;Want door een vrouw, [die] een hoer is, komt men tot een stuk broods; en eens mans huisvrouw jaagt de kostelijke ziel.  
 Spreuken 7:10&nbsp;&nbsp;En ziet, een vrouw ontmoette hem in hoerenversiersel, en met het hart op haar hoede;  
 Spreuken 23:27&nbsp;&nbsp;Want een hoer is een diepe gracht, en een vreemde vrouw is een enge put.
-Geschiedenissen met betrekking tot hoererij en wetten en profetieën met betrekking tot afgodenhoererij.  
 Spreuken 29:3&nbsp;&nbsp;Een man, die de wijsheid bemint, verblijdt zijn vader; maar die een metgezel der hoeren is, brengt het goed door.  
 Geschiedenissen met betrekking tot hoererij en wetten en profetieën met betrekking tot afgodenhoererij.  
 
@@ -177,24 +180,24 @@ Tegen echtscheiding en seks buiten het huwelijk, zie alle benadrukte NT-teksten 
 Genesis 2:24&nbsp;&nbsp;Daarom zal de man zijn vader en zijn moeder verlaten, en zijn vrouw aankleven; en zij zullen tot een vlees zijn.  
 Exodus 20:14&nbsp;&nbsp;Gij zult niet echtbreken.  
 Deuteronomium 5:18&nbsp;&nbsp;En gij zult geen overspel doen.  
-&nbsp;&nbsp;&nbsp;--> impliceert een verbond, namelijk de echt. In het Hebreeuws staat hetzelfde woord als in Ex. 20:14. In het Nederland zijn het synoniemen
+&nbsp;&nbsp;&nbsp;--> Impliceert een verbond, namelijk de echt. In het Hebreeuws staat hetzelfde woord als in Ex. 20:14. In het Nederland zijn het synoniemen.  
 Deuteronomium 22:28-29&nbsp;&nbsp;Wanneer een man een jonge dochter zal gevonden hebben, die een maagd is, dewelke niet ondertrouwd is, en haar zal gegrepen en bij haar gelegen hebben, en zij gevonden zullen zijn;&nbsp;&nbsp;Zo zal de man, die bij haar gelegen heeft, den vader van de jonge dochter vijftig zilverlingen geven, en zij zal hem ter vrouwe zijn, omdat hij haar vernederd heeft; hij zal ze niet mogen laten gaan al zijn dagen.  
-&nbsp;&nbsp;&nbsp;--> seks hebben is trouwen, God gebied dit i.t.t. omliggende gebruiken / culturen  
+&nbsp;&nbsp;&nbsp;--> Seks hebben is trouwen, God gebied dit i.t.t. omliggende gebruiken / culturen.  
 Deuteronomium 24:1&nbsp;&nbsp;Wanneer een man een vrouw zal genomen en die getrouwd hebben,  
-Maleachi 2:14&nbsp;&nbsp;Gij nu zegt: Waarom? Daarom dat de HEERE een Getuige geweest is, tussen u en tussen de huisvrouw uwer jeugd, met dewelke gij trouwelooslijk handelt; daar zij toch uw gezellin, en de huisvrouw uws verbonds is.  
-&nbsp;&nbsp;&nbsp;--> weer dat verbond  
+Maleachi 2:14-16&nbsp;&nbsp;Gij nu zegt: Waarom? Daarom dat de HEERE een Getuige geweest is, tussen u en tussen de huisvrouw uwer jeugd, met dewelke gij trouwelooslijk handelt; daar zij toch uw gezellin, en de huisvrouw uws verbonds is.&nbsp;&nbsp;Heeft Hij niet maar één gemaakt, hoewel Hij des geestes overig had? En waarom [maar] dien enen? Hij zocht een zaad Gods. Daarom, wacht u met uw geest, en dat niemand trouwelooslijk handele tegen de huisvrouw zijner jeugd.&nbsp;&nbsp;Want de HEERE, de God Israëls, zegt dat Hij het verlaten haat, alhoewel hij den wrevel bedekt met zijn kleed, zegt de HEERE der heirscharen; daarom, wacht u met uw geest, dat gij niet trouwelooslijk handelt.  
+&nbsp;&nbsp;&nbsp;--> Al weer dat verbond, waarvan God het haat als het verbroken wordt; geen echtscheiding.  
 Mattheüs 19:3-6&nbsp;&nbsp;En de Farizeën kwamen tot Hem, verzoekende Hem, en zeggende tot Hem: Is het een mens geoorloofd zijn vrouw te verlaten, om allerlei oorzaak?&nbsp;&nbsp;Doch Hij, antwoordende, zeide tot hen: Hebt gij niet gelezen, Die van den beginne [den] [mens] gemaakt heeft, dat Hij ze gemaakt heeft man en vrouw?&nbsp;&nbsp;En gezegd heeft: Daarom zal een mens vader en moeder verlaten, en zal zijn vrouw aanhangen, en die twee zullen tot één vlees zijn;&nbsp;&nbsp;Alzo dat zij niet meer twee zijn, maar een vlees. Hetgeen dan God samengevoegd heeft, scheide de mens niet.  
-&nbsp;&nbsp;&nbsp;--> getrouwd is getrouwd  
+&nbsp;&nbsp;&nbsp;--> Getrouwd is getrouwd.  
 Johannes 4:16-18&nbsp;&nbsp;Jezus zeide tot haar: Ga heen, roep uw man, en kom hier.&nbsp;&nbsp;De vrouw antwoordde en zeide: Ik heb geen man. Jezus zeide tot haar: Gij hebt wel gezegd: Ik heb geen man.&nbsp;&nbsp;Want gij hebt vijf mannen gehad, en dien gij nu hebt, is uw man niet; dat hebt gij met waarheid gezegd.  
-&nbsp;&nbsp;&nbsp;--> getrouwd is getrouwd  
+&nbsp;&nbsp;&nbsp;--> Getrouwd is getrouwd.  
 Efeze 5:30-31&nbsp;&nbsp;Want wij zijn leden Zijns lichaams, van Zijn vlees en van Zijn benen.&nbsp;&nbsp;Daarom zal een mens zijn vader en moeder verlaten, en zal zijn vrouw aanhangen; en zij twee zullen tot een vlees wezen.  
-&nbsp;&nbsp;&nbsp;--> het huwelijk is een afspiegeling van Jezus Christus en Zijn Gemeente  
+&nbsp;&nbsp;&nbsp;--> Het huwelijk is een afspiegeling van Jezus Christus en Zijn Gemeente.  
 Hebreeën 13:4&nbsp;&nbsp;Het huwelijk [is] eerlijk onder allen, en het bed onbevlekt,  
 Openbaring 21:2&nbsp;&nbsp;En ik, Johannes, zag de heilige stad, het nieuwe Jeruzalem, nederdalende van God uit den hemel, toebereid als een bruid, die voor haar man versierd is.  
 Openbaring 21:9&nbsp;&nbsp;En tot mij kwam een van de zeven engelen, die de zeven fiolen hadden, welke vol geweest waren van de zeven laatste plagen, en sprak met mij, zeggende: Kom herwaarts, ik zal u tonen de Bruid, de Vrouw des Lams.  
-&nbsp;&nbsp;&nbsp;--> net zoals in Efeze is het huwelijk een afspiegeling van Gods verbond met Zijn volk  
+&nbsp;&nbsp;&nbsp;--> Net zoals in Efeze is het huwelijk een afspiegeling van Gods verbond met Zijn volk.  
 Openbaring 22:17&nbsp;&nbsp;En de Geest en de Bruid zeggen: Kom! En die het hoort, zegge: Kom! En die dorst heeft, kome; en die wil, neme het water des levens om niet.  
-&nbsp;&nbsp;&nbsp;--> net zoals in Efeze is het huwelijk een afspiegeling van Gods verbond met Zijn volk. Zie ook alle profetiën waar God het volk Israël hoererij verwijdt als zij andere goden nawandelen. Het gaat de onlosmakelijk verbintenis, om het verbond.  
+&nbsp;&nbsp;&nbsp;--> Net zoals in Efeze is het huwelijk een afspiegeling van Gods verbond met Zijn volk. Zie ook alle profetieën waar God het volk Israël hoererij verwijdt als zij andere goden nawandelen. Het gaat de onlosmakelijk verbintenis, om het verbond.  
 
 Heidelbergse Catechismus Zondag 41:  
 Vr. + Antw. 108: Wat leert ons het zevende gebod?&nbsp;&nbsp;Dat alle onkuisheid van God vervloekt is, [Lev. 18:28] en dat wij daarom, haar van harte vijand zijnde, [Jud.:23] kuis en ingetogen leven moeten, [1 Thess. 4:3-5] hetzij in den heiligen huwelijken staat of daarbuiten [Hebr. 13:4; 1 Kor. 7:7]  
