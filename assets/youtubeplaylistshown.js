@@ -58,6 +58,11 @@ function showCard(id) {
 
 const today = new Date();
 const year = today.getFullYear();
+// First Advent Sunday
+const firstAdvent = new Date(year, 10, 27);
+firstAdvent.setDate(
+  firstAdvent.getDate() + (7 - firstAdvent.getDay()) % 7
+);
 const easter = getEaster(year);
 // Palm Sunday
 const palmSunday = new Date(easter);
@@ -87,8 +92,8 @@ const day = today.getDate();
 if ((month === 11 && day >= 29) || (month === 0 && day <= 7)) {
   showCard("on");
 }
-// Christmas: Dec 1 → Dec 28
-else if (month === 11 && day >= 1 && day <= 28) {
+// Christmas: First Advent Sunday → Dec 28
+else if (isBetween(today, firstAdvent, new Date(year, 11, 28))) {
   showCard("kerst");
 }
 // Easter season
