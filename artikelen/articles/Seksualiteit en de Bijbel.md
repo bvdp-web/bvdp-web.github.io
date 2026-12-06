@@ -1,7 +1,7 @@
 ---
 title: Seksualiteit en de Bijbel
 date: 2026-07-11
-update: 2026-12-05
+update: 2026-12-06
 description: Wat heeft de Bijbel te melden over seksualiteit
 ---
 
@@ -28,8 +28,8 @@ Arterburn, Stephen en Fred Stoeker - *Every Young Man’s Battle Guide: Weapons 
 Ethridge, Shannon en Stephen Arterburn - *Every Young Woman’s Battle: Guarding Your Mind, Heart, and Body in a Sex-Saturated World* (2004)  
 
 ## Oude Testament  
-### lemma.sesb.h:נאף / נַאֲפוּפִים / נִאֻפִים (overspel, echtbreken)  
-BHS[^1]: 31+2+1x in 26+2+1 verzen  
+### root.h:נאף (overspel, echtbreken)  
+LHB: 34x in 29 verzen  
 
 *Exodus 20:14*&nbsp;&nbsp;Gij zult niet echtbreken.  
 Leviticus 20:10&nbsp;&nbsp;Een man ook, die met iemands huisvrouw overspel zal gedaan hebben, dewijl hij met zijns naasten vrouw overspel gedaan heeft, zal zekerlijk gedood worden, de overspeler en de overspeelster.  
@@ -40,12 +40,11 @@ Spreuken 6:32&nbsp;&nbsp;[Maar] die met een vrouw overspel doet, is verstandeloo
 Spreuken 30:20&nbsp;&nbsp;Alzo is de weg ener overspelige vrouw; zij eet en wist haar mond, en zegt: Ik heb geen ongerechtigheid gewrocht!  
 Profetieën waarin God overspel verwijdt.  
 
-### lemma.sesb.h:זנה.1 / זְנוּנִים (hoererij)  
-BHS: 93+12x in 82+10 verzen  
+### root.h:זנה.1 (hoererij)  
+LHB: 135x in 108 verzen  
 
-lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים +   
-lemma.sesb.h:זְנוּנִים NOT lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים:  
-BHS: 86+5x in 76+5 verzen  
+root.h:זנה.1 NOT root.h:נאף:  
+LHB: 124x in 99 verzen  
 
 Leviticus 19:29&nbsp;&nbsp;Gij zult uw dochter niet ontheiligen, haar ter hoererij houdende; opdat het land niet hoerere, en het land met schandelijke daden vervuld worde.  
 Leviticus 21:7&nbsp;&nbsp;Zij zullen geen vrouw nemen, die een hoer of ontheiligde is, noch een vrouw nemen, die van haar man verstoten is; want hij is zijn God heilig.  
@@ -59,11 +58,11 @@ Spreuken 23:27&nbsp;&nbsp;Want een hoer is een diepe gracht, en een vreemde vrou
 Spreuken 29:3&nbsp;&nbsp;Een man, die de wijsheid bemint, verblijdt zijn vader; maar die een metgezel der hoeren is, brengt het goed door.  
 Geschiedenissen met betrekking tot hoererij en wetten en profetieën met betrekking tot afgodenhoererij.  
 
-### lemma.sesb.h:קָדֵשׁ.1 (tempelprostituee)  
-BHS: 11x in 9 verzen  
+### lemma.h:קָדֵשׁ.1 (tempelprostituee)  
+LHB: 11x in 9 verzen  
 
-lemma.sesb.h:קָדֵשׁ.1 NOT lemma.sesb.h:זְנוּנִים NOT lemma.sesb.h:זנה.1 NOT lemma.sesb.h:נאף NOT lemma.sesb.h:נַאֲפוּפִים NOT lemma.sesb.h:נִאֻפִים:  
-BHS: 10x in 8 verzen  
+lemma.h:קָדֵשׁ.1 NOT root.h:זנה.1 NOT root.h:נאף:  
+LHB: 10x in 8 verzen  
 
 Genesis 38:21-22&nbsp;&nbsp;En hij vraagde de lieden van haar plaats, zeggende: Waar is de hoer, die bij deze twee fonteinen aan den weg was? En zij zeiden: Hier is geen hoer geweest.&nbsp;&nbsp;En hij keerde weder tot Juda, en zeide: Ik heb haar niet gevonden; en ook zeiden de lieden van die plaats: Hier is geen hoer geweest.  
 Job 36:14&nbsp;&nbsp;Hun ziel zal in de jonkheid sterven, en hun leven onder de schandjongens.  
@@ -81,7 +80,7 @@ Leviticus 18 en 20 en Deuteronomium 22:22-30
 
 ## Nieuwe Testament  
 ### root.g:μοιχος / moichos (overspel)  
-NA28[^2]: 32x in 27 verzen  
+NA28: 32x in 27 verzen  
 
 *Mattheüs 5:27-28*&nbsp;&nbsp;Gij hebt gehoord, dat [van] de ouden gezegd is: Gij zult geen overspel doen.&nbsp;&nbsp;Maar Ik zeg u, dat zo wie een vrouw [aan] ziet, om dezelve te begeren, die heeft alrede overspel in zijn hart met haar gedaan.  
 *Mattheüs 5:32*&nbsp;&nbsp;Maar Ik zeg u, dat zo wie zijn vrouw verlaten zal, anders dan uit oorzake van hoererij, die maakt, dat zij overspel doet; en zo wie de verlatene zal trouwen, die doet overspel.  
@@ -101,7 +100,7 @@ Johannes 8:3-4&nbsp;&nbsp;En de Schriftgeleerden en de Farizeën brachten tot He
 Romeinen 2:22&nbsp;&nbsp;Die zegt, dat men geen overspel doen zal, doet gij overspel? Die van de afgoden een gruwel hebt, berooft gij het heilige?  
 *Romeinen 7:3*&nbsp;&nbsp;Daarom dan, indien zij eens anderen mans wordt, terwijl de man leeft, zo zal zij een overspeelster genaamd worden; maar indien de man gestorven is, zo is zij vrij van de wet, alzo dat zij geen overspeelster is, als zij eens anderen mans wordt.  
 Romeinen 13:9&nbsp;&nbsp;Want dit: Gij zult geen overspel doen, gij zult niet doden, gij zult niet stelen, gij zult geen valse getuigenis geven, gij zult niet begeren; en zo er enig ander gebod is, wordt in dit woord als in een hoofdsom begrepen, [namelijk] in dit: Gij zult uw naaste liefhebben gelijk uzelven.  
-1 Korinthe 6:10 (9)[^3]&nbsp;&nbsp;Dwaalt niet; noch hoereerders, noch afgodendienaars, noch overspelers, noch ontuchtigen, noch die bij mannen liggen, noch dieven, noch gierigaards, noch dronkaards, geen lasteraars, geen rovers zullen het Koninkrijk Gods beërven.  
+1 Korinthe 6:10 (9)[^1]&nbsp;&nbsp;Dwaalt niet; noch hoereerders, noch afgodendienaars, noch overspelers, noch ontuchtigen, noch die bij mannen liggen, noch dieven, noch gierigaards, noch dronkaards, geen lasteraars, geen rovers zullen het Koninkrijk Gods beërven.  
 *Hebreeën 13:4*&nbsp;&nbsp;Het huwelijk [is] eerlijk onder allen, en het bed onbevlekt; maar hoereerders en overspelers zal God oordelen.  
 Jakobus 2:11&nbsp;&nbsp;Want Die gezegd heeft: Gij zult geen overspel doen, Die heeft ook gezegd: Gij zult niet doden. Indien gij nu geen overspel zult doen, maar zult doden, zo zijt gij een overtreder der wet geworden.  
 Jakobus 4:4&nbsp;&nbsp;Overspelers en overspeleressen, weet gij niet, dat de vriendschap der wereld een vijandschap Gods is? Zo wie dan een vriend der wereld wil zijn, die wordt een vijand van God gesteld.  
@@ -220,6 +219,4 @@ Echter, masturbatie zonder je schuldig te maken aan Mattheüs 5:28 “Maar Ik ze
 
 Verder is seksualiteit en seks relationeel en lichamelijk-emotioneel-spiritueel bedoeld. Solistische masturbatie is dat duidelijk niet.  
 
-[^1]: BHS is de *Biblia Hebraica Stuttgartensia*. Het +-teken geven de verschillende Hebreeuwse lemma’s aan waarmee ik gezocht heb in <a href="https://www.logos.com/" target="_blank" rel="noopener noreferrer">Logos Bible Software</a>.  
-[^2]: NA28 is de *Nestle-Aland Greek New Testament*, 28ste editie.  
-[^3]: In de NA28 is het vers 9 in tegenstelling tot enkele vertalingen waaronder de Statenvertaling.  
+[^1]: In de NA28 is het vers 9 in tegenstelling tot enkele vertalingen waaronder de Statenvertaling.  
