@@ -1,6 +1,7 @@
 ---
 title: Liefde en de Bijbel
 date: 2026-07-04
+update: 2026-12-06
 description: Welke verschillende vormen komen er in de Bijbel voor en wat houden deze in.
 ---
 
@@ -17,7 +18,7 @@ De seksuele liefde, eros, kan zeker voortvloeien uit de agape en philia tussen m
 In het onderstaand overzicht heb ik per testament de Hebreeuwse respectievelijk de Griekse woorden weergegeven met de Nederlandse vertaling, de Statenvertaling. Ook heb ik voor de statistiek weergegeven hoe vaak en in hoeveel verzen deze woorden worden gebruikt. Ook heb ik per woord enkele of meerdere exemplarische teksten weergegeven.  
 
 ### Oude Testament  
-1. Ahavah ((lemma.sesb.h:אהב) / (lemma.sesb.h:אֲהָבָה)) &nbsp;&nbsp;&nbsp; (210+38x;197+35vs BHS)  
+1. Ahavah ((root.h:אהב) / (root.h:אַ֫הַב)) &nbsp;&nbsp;&nbsp; (252+39x;229+35vs LHB[^1])  
 &nbsp;&nbsp;&nbsp; --> Goddelijke en menselijke liefde  
 &nbsp;&nbsp;&nbsp; --> Spr. 10:12; Pred. 9:1; Hooglied 3:5; Jer. 31:3  
 “Haat verwekt krakelen, maar de liefde dekt alle overtredingen toe.”  
@@ -25,7 +26,7 @@ In het onderstaand overzicht heb ik per testament de Hebreeuwse respectievelijk 
 “Ik bezweer u, gij dochteren van Jeruzalem, die bij de reeën of bij de hinden des velds zijt, dat gij de liefde niet opwekt, noch wakker maakt, totdat het haar luste.”  
 “De HEERE is mij verschenen van verre tijden. Ja, Ik heb u liefgehad met een eeuwige liefde; daarom heb Ik u getrokken met goedertierenheid.”  
 
-2. Chesed (lemma.sesb.h:חֶסֶד.2) &nbsp;&nbsp;&nbsp; (245x;239vs BHS)  
+2. Chesed (root.h:חסד.2) &nbsp;&nbsp;&nbsp; (289x;279vs LHB)  
 &nbsp;&nbsp;&nbsp; --> verbondsliefde, trouw, genade, standvastige liefde, goedertieren-, barmhartigheid  
 &nbsp;&nbsp;&nbsp; --> Ex. 20:6; Ps. 42:9; Jes. 16:5; Jer. 31:3; Jona 2:9  
 “En doe barmhartigheid aan duizenden dergenen die Mij liefhebben en Mijn geboden onderhouden.”  
@@ -34,14 +35,14 @@ In het onderstaand overzicht heb ik per testament de Hebreeuwse respectievelijk 
 “De HEERE is mij verschenen van verre tijden. Ja, Ik heb u liefgehad met een eeuwige liefde; daarom heb Ik u getrokken met goedertierenheid.”  
 “Maar ik zal U offeren met de stem der dankzegging; wat ik beloofd heb, zal ik betalen. Het heil is des HEEREN.”  
 
-3. Dod (lemma.sesb.h:דֹּוד) &nbsp;&nbsp;&nbsp; (61x;53vs BHS)  
-&nbsp;&nbsp;&nbsp; --> romantische liefde, geliefde, minaar (40x;33vs) / oom  
+3. Dod (root.h:דּוֹד) &nbsp;&nbsp;&nbsp; (85x;73vs LHB)  
+&nbsp;&nbsp;&nbsp; --> romantische liefde, geliefde, minaar (44x;37vs) / oom, tante  
 &nbsp;&nbsp;&nbsp; --> Hooglied 1:2; 5:1; 8:14 (heel Hooglied op hoofdstuk 3 na)  
 “Hij kusse mij met de kussen Zijns monds; want Uw uitnemende liefde is beter dan wijn.”  
 “Ik ben in Mijn hof gekomen, o Mijn zuster, o bruid. Ik heb Mijn mirre geplukt, met Mijn specerij; Ik heb Mijn honingraten met Mijn honing gegeten; Ik heb Mijn wijn mitsgaders Mijn melk gedronken. Eet, vrienden, drinkt, en wordt dronken, o liefsten.”  
 “Kom haastelijk, mijn Liefste, en wees Gij gelijk een ree, of gelijk een welp der herten, op de bergen der specerijen.”  
 
-4. Rea (lemma.sesb.h:רֵעַ.2) &nbsp;&nbsp;&nbsp; (187x;172vs BHS)  
+4. Rea (root.h:רעה.2) &nbsp;&nbsp;&nbsp; (252x;233vs LHB)  
 &nbsp;&nbsp;&nbsp; --> vriendschap, kameraadschap / de ander  
 &nbsp;&nbsp;&nbsp; --> Ex. 20:17; Lev. 19:18; 1 Sam. 20:41  
 “Gij zult niet begeren uws naasten huis; gij zult niet begeren uws naasten vrouw, noch zijn dienstknecht, noch zijn dienstmaagd, noch zijn os, noch zijn ezel, noch iets dat uws naasten is.”  
@@ -83,3 +84,5 @@ In het onderstaand overzicht heb ik per testament de Hebreeuwse respectievelijk 
 &nbsp;&nbsp;&nbsp; --> zelfliefde  
 &nbsp;&nbsp;&nbsp; --> 2 Tim. 3:2  
 “Want de mensen zullen zijn liefhebbers van zichzelven, geldgierig, laatdunkend, hovaardig, lasteraars, den ouders ongehoorzaam, ondankbaar, onheilig;”  
+
+[^1]:Lexham Hebrew Bible. In tegenstelling tot de BHS, staat de LHB mij toe om met het effectievere ‘root.h’ te zoeken in Logos Bible Software in plaats van ‘lemma.sesb.h:’.  
