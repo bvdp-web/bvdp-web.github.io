@@ -40,7 +40,7 @@ Spreuken 6:32&nbsp;&nbsp;[Maar] die met een vrouw overspel doet, is verstandeloo
 Spreuken 30:20&nbsp;&nbsp;Alzo is de weg ener overspelige vrouw; zij eet en wist haar mond, en zegt: Ik heb geen ongerechtigheid gewrocht!  
 Profetieën waarin God overspel verwijdt.  
 
-### root.h:זנה.1 (hoererij)  
+### root.h:זנה.1 (ontucht plegen, hoer, hoereren)  
 LHB: 135x in 108 verzen  
 
 root.h:זנה.1 NOT root.h:נאף:  
@@ -56,6 +56,8 @@ Spreuken 6:26&nbsp;&nbsp;Want door een vrouw, [die] een hoer is, komt men tot ee
 Spreuken 7:10&nbsp;&nbsp;En ziet, een vrouw ontmoette hem in hoerenversiersel, en met het hart op haar hoede;  
 Spreuken 23:27&nbsp;&nbsp;Want een hoer is een diepe gracht, en een vreemde vrouw is een enge put.
 Spreuken 29:3&nbsp;&nbsp;Een man, die de wijsheid bemint, verblijdt zijn vader; maar die een metgezel der hoeren is, brengt het goed door.  
+*Ezechiël 23:3*&nbsp;&nbsp;Dezen hoereerden in Egypte; in haar jeugd hoereerden zij; daar werden haar borsten gedrukt, en daar werden de tepelen haars maagdoms betast.  
+*Ezechiël 23:8*&nbsp;&nbsp;Zij verliet ook niet haar hoererijen, [gebracht] uit Egypte; want zij hadden bij haar in haar jeugd gelegen, en zij hadden de tepelen haars maagdoms betast, en zij hadden hun hoererij over haar uitgestort.  
 Geschiedenissen met betrekking tot hoererij en wetten en profetieën met betrekking tot afgodenhoererij.  
 
 ### lemma.h:קָדֵשׁ.1 (tempelprostituee)  
