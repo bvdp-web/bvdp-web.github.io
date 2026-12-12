@@ -538,6 +538,7 @@
     { ref: "Hosea 11:8-9", label: "Hoséa 11:8-9" },
     { ref: "Hosea 13:4", label: "Hoséa 13:4" },
     { ref: "Hosea 14:5", label: "Hoséa 14:5" },
+    { ref: "Hosea 14:10", label: "Hoséa 14:10" },
     { ref: "Joel 2:12-13", label: "Joël 2:12-13" },
     { ref: "Joel 2:25-26", label: "Joël 2:25-26" },
     { ref: "Joel 2:28-29", label: "Joël 2:28-29" },
